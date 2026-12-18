@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Happy Birthday Marlon 🌿</title>
+<meta name="claude:search" content="Website ulang tahun untuk HP dengan tema taman hijau dan coklat bumi. Tiup lilin di kue, buka kotak kado lewat kuis lima soal, lalu baca surat yang diketik huruf demi huruf, dengan musik kotak musik lembut. Mirip kartu ulang tahun interaktif.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#f3f7e6;--bg2:#d9e7c4;--card:#fffdf4;--ink:#5a3e28;--g:#6f9150;--gd:#4a6a35;--br:#8a5d3b;--cream:#f6e8c8;--ac:#e9b872;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg1:#222d1d;--bg2:#162012;--card:#33301f;--ink:#f1e6d0;--g:#8fb36c;--gd:#a9cf85;--br:#c08a5c;--cream:#e8d6a8;color-scheme:dark}}
+:root[data-theme="dark"]{--bg1:#222d1d;--bg2:#162012;--card:#33301f;--ink:#f1e6d0;--g:#8fb36c;--gd:#a9cf85;--br:#c08a5c;--cream:#e8d6a8;color-scheme:dark}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;margin:0;overflow:hidden}
+body{font-family:'Fredoka',system-ui,sans-serif;color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));position:relative}
+.scene{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center;gap:16px;z-index:2}
+.scene.on{display:flex;animation:fade .6s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+h1{font-family:'Caveat',cursive;font-size:3rem;margin:0;color:var(--gd);line-height:1}
+p{margin:0;font-size:1.05rem}
+.btn{font:inherit;font-weight:600;font-size:1.15rem;padding:14px 34px;border:0;border-radius:30px;background:var(--g);color:#fff;box-shadow:0 5px 0 var(--gd);cursor:pointer}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--gd)}
+.leaf{position:fixed;top:-40px;font-size:1.6rem;opacity:.55;pointer-events:none;z-index:1;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(300deg)}}
+#mute{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:12px;z-index:9;border:0;background:var(--card);border-radius:50%;width:42px;height:42px;font-size:1.2rem;display:none;box-shadow:0 2px 6px #0003}
+/* cake */
+.cake{position:relative;width:250px;margin-top:10px}
+.candles{display:flex;justify-content:space-around;padding:0 18px;position:relative;z-index:2;margin-bottom:-4px}
+.candle{position:relative;width:38px;height:82px;border:0;background:none;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end}
+.candle b{display:block;width:10px;height:42px;border-radius:3px;background:repeating-linear-gradient(135deg,#fff 0 6px,var(--g) 6px 12px)}
+.flame{width:13px;height:21px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;background:radial-gradient(circle at 50% 70%,#fff7c4,#ffb23f 70%);box-shadow:0 0 14px 4px #ffcf6b88;animation:fl .35s infinite alternate;transform-origin:50% 100%;margin-bottom:2px}
+@keyframes fl{to{transform:scale(.9,1.12) rotate(-5deg)}}
+.candle.off .flame{display:none}
+.candle.off::after{content:"";position:absolute;bottom:44px;width:14px;height:14px;border-radius:50%;background:#9a9a8a88;filter:blur(3px);animation:puff 1.4s forwards}
+@keyframes puff{to{transform:translateY(-50px) scale(2.4);opacity:0}}
+.tier{border-radius:14px}
+.t1{height:64px;background:radial-gradient(circle,#e9b872 3px,transparent 4px) 0 0/22px 22px,var(--cream);border-bottom:10px solid #fff8;position:relative;z-index:1}
+.t2{height:74px;width:116%;margin:-6px -8%;background:linear-gradient(var(--cream) 0 16px,var(--br) 16px);border-radius:16px 16px 20px 20px;position:relative;box-shadow:inset 0 -10px #0002}
+.plate{width:290px;height:14px;margin:-4px -20px;border-radius:50%;background:var(--g);box-shadow:0 6px #0002;position:relative}
+/* gift */
+.gift{position:relative;width:150px;height:140px;border:0;background:none;padding:0;animation:bob 1.6s infinite alternate ease-in-out}
+@keyframes bob{to{transform:translateY(-10px) rotate(2deg)}}
+.gift .body{position:absolute;bottom:0;left:8px;right:8px;height:92px;background:var(--br);border-radius:8px}
+.gift .lid{position:absolute;top:18px;left:0;right:0;height:36px;background:var(--g);border-radius:8px;box-shadow:0 3px #0003;transition:transform .9s,opacity .9s}
+.gift .rib{position:absolute;bottom:0;left:calc(50% - 11px);width:22px;height:112px;background:var(--ac)}
+.gift .bow{position:absolute;top:-2px;left:calc(50% - 22px);font-size:2.2rem;transition:transform .9s,opacity .9s}
+.gift.open{animation:none}.gift.open .lid,.gift.open .bow{transform:translateY(-120px) rotate(25deg);opacity:0}
+.quiz{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-radius:26px 26px 0 0;padding:20px 20px calc(20px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px #0003;display:none;text-align:center;animation:up .4s}
+@keyframes up{from{transform:translateY(100%)}}
+.quiz.on{display:block}
+.quiz small{color:var(--g);font-weight:600}
+.quiz h2{font-size:1.2rem;margin:6px 0 14px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{font:inherit;padding:13px 8px;border-radius:16px;border:2px solid var(--g);background:transparent;color:var(--ink);font-size:1rem}
+.opt.ok{background:var(--g);color:#fff}
+/* letter */
+#letter{justify-content:flex-start;padding-top:calc(env(safe-area-inset-top,0px) + 56px)}
+.paper{width:100%;max-width:440px;flex:1;min-height:0;overflow:auto;background:var(--card);border-radius:18px;padding:22px;text-align:left;box-shadow:0 8px 24px #0003;border-top:8px solid var(--g)}
+#txt{white-space:pre-wrap;font-size:1.02rem;line-height:1.65;margin:0}
+#txt::after{content:"▍";color:var(--g);animation:bl 1s infinite}
+.done #txt::after{display:none}
+@keyframes bl{50%{opacity:0}}
+#cv{position:fixed;inset:0;pointer-events:none;z-index:8}
+.pig{position:relative;width:260px;height:200px;animation:bob 1.8s infinite alternate ease-in-out}
+.pig svg{width:100%;height:100%;overflow:visible}
+.arm{transform-origin:150px 140px;animation:throw 1.6s infinite}
+@keyframes throw{0%,30%{transform:rotate(0)}45%{transform:rotate(-24deg)}60%,100%{transform:rotate(0)}}
+.hr{position:absolute;left:128px;top:100px;font-size:1.7rem;opacity:0;animation:fly 2.4s infinite var(--d)}
+@keyframes fly{0%{opacity:0;transform:translate(0,0) scale(.5)}15%{opacity:1}100%{opacity:0;transform:translate(95px,-130px) scale(1.4) rotate(20deg)}}
+</style></head><body>
+<canvas id="cv"></canvas>
+<button id="mute" aria-label="Musik">🎵</button>
+
+<section class="scene on" id="s0">
+<div style="font-size:3.4rem">🌿🎂🌼</div>
+<h1>Happy Birthday, Marlon!</h1>
+<p>Ada kejutan kecil di taman ini.<br>Pasang volume ya.</p>
+<button class="btn" id="start">Mulai</button>
+</section>
+
+<section class="scene" id="s1">
+<h1>Tiup lilinnya!</h1>
+<p>Pencet tiap lilin sampai mati semua</p>
+<div class="cake"><div class="candles" id="candles"></div><div class="tier t1"></div><div class="tier t2"></div><div class="plate"></div></div>
+<p id="left">Lilin menyala: 5</p>
+</section>
+
+<section class="scene" id="s2" style="justify-content:flex-start;padding-top:14vh">
+<h1 id="gt">Ada kado buat kamu!</h1>
+<p id="gm">Pencet kotaknya</p>
+<button class="gift" id="gift" aria-label="Kotak kado"><span class="body"></span><span class="rib"></span><span class="lid"></span><span class="bow">🎀</span></button>
+</section>
+
+<section class="scene" id="letter">
+<div class="paper" id="paper"><p id="txt"></p></div>
+<div id="after" style="display:none;gap:12px"><button class="btn" id="again">Baca lagi 🌼</button><button class="btn" id="next">Lanjut 💚</button></div>
+</section>
+
+<section class="scene" id="s3">
+<div class="pig">
+<svg viewBox="0 0 240 190" aria-label="Marmut kirim flying kiss">
+<ellipse cx="120" cy="130" rx="78" ry="52" fill="#b9814f"/>
+<ellipse cx="120" cy="152" rx="46" ry="28" fill="#f6e8c8"/>
+<ellipse cx="82" cy="178" rx="16" ry="8" fill="#e8b4a0"/><ellipse cx="158" cy="178" rx="16" ry="8" fill="#e8b4a0"/>
+<ellipse cx="120" cy="84" rx="52" ry="46" fill="#c9915b"/>
+<path d="M120 44Q106 70 113 94Q120 102 127 94Q134 70 120 44Z" fill="#f6e8c8"/>
+<ellipse cx="78" cy="58" rx="16" ry="11" fill="#a56d3f" transform="rotate(-30 78 58)"/><ellipse cx="78" cy="58" rx="9" ry="6" fill="#e8a0a0" transform="rotate(-30 78 58)"/>
+<ellipse cx="162" cy="58" rx="16" ry="11" fill="#a56d3f" transform="rotate(30 162 58)"/><ellipse cx="162" cy="58" rx="9" ry="6" fill="#e8a0a0" transform="rotate(30 162 58)"/>
+<circle cx="100" cy="82" r="6" fill="#3b2616"/><circle cx="102" cy="80" r="2" fill="#fff"/>
+<path d="M133 83q8-8 16 0" stroke="#3b2616" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<circle cx="86" cy="98" r="8" fill="#f2a29a" opacity=".55"/><circle cx="154" cy="98" r="8" fill="#f2a29a" opacity=".55"/>
+<ellipse cx="120" cy="97" rx="6" ry="4.5" fill="#d98a8a"/>
+<ellipse cx="120" cy="108" rx="5" ry="4" fill="#e06a7a"/>
+<g class="arm"><ellipse cx="152" cy="124" rx="10" ry="17" fill="#b9814f" transform="rotate(25 152 124)"/><circle cx="142" cy="112" r="5" fill="#e8b4a0"/></g>
+</svg>
+<span class="hr" style="--d:0s">💚</span><span class="hr" style="--d:.8s">🤎</span><span class="hr" style="--d:1.6s">💚</span>
+</div>
+<h1>Mwah! 😘</h1>
+<p>Sekali lagi, selamat ulang tahun, Marlon!<br>Dari si marmut imut gemes 🌿🌼</p>
+<button class="btn" id="back">Baca surat lagi</button>
+</section>
+
+<div class="quiz" id="quiz"><small id="qn"></small><h2 id="qq"></h2><div class="opts" id="opts"></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+for(let i=0;i<7;i++){const l=document.createElement('div');l.className='leaf';l.textContent=['🍃','🌿','🍂'][i%3];l.style.left=(i*15+3)+'%';l.style.animationDuration=(9+i*2)+'s';l.style.animationDelay=(-i*2)+'s';document.body.appendChild(l)}
+const go=id=>{document.querySelectorAll('.scene').forEach(s=>s.classList.toggle('on',s.id===id))};
+
+/* music: lembut ala kotak musik (melodi Happy Birthday) */
+let ac,master,timer,playing=false;
+const F={C4:261.63,D4:293.66,E4:329.63,F4:349.23,G4:392,A4:440,B4:493.88,C5:523.25,D5:587.33,E5:659.25,F5:698.46,G5:783.99};
+const song=[['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',2],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',3]];
+function note(f,t,d){[[f,.2],[f*2,.06]].forEach(([fr,v])=>{const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.value=fr;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0005,t+d+.9);o.connect(g);g.connect(master);o.start(t);o.stop(t+d+1)})}
+function loop(){let t=ac.currentTime+.1;song.forEach(([n,b])=>{note(F[n],t,b*.6);t+=b*.6});timer=setTimeout(loop,(t-ac.currentTime+3)*1000)}
+function music(on){try{if(on){if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.connect(ac.destination)}ac.resume();master.gain.value=.8;if(!playing)loop();playing=true}else{clearTimeout(timer);playing=false;if(master)master.gain.value=0}}catch(e){}$('mute').textContent=playing?'🎵':'🔇'}
+$('mute').onclick=()=>music(!playing);
+
+/* confetti */
+const cv=$('cv'),cx=cv.getContext('2d');let ps=[],raf;
+function confetti(){cv.width=innerWidth;cv.height=innerHeight;const cols=['#6f9150','#a9cf85','#8a5d3b','#e9b872','#f6e8c8','#d98e73'];
+ps=Array.from({length:130},()=>({x:innerWidth/2,y:innerHeight*.55,vx:(Math.random()-.5)*14,vy:-Math.random()*16-4,r:Math.random()*6,s:Math.random()*8+5,c:cols[Math.random()*6|0],a:1}));cancelAnimationFrame(raf);
+(function f(){cx.clearRect(0,0,cv.width,cv.height);ps.forEach(p=>{p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.r+=.2;p.a-=.006;cx.save();cx.globalAlpha=Math.max(p.a,0);cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});ps=ps.filter(p=>p.a>0&&p.y<cv.height+20);if(ps.length)raf=requestAnimationFrame(f);else cx.clearRect(0,0,cv.width,cv.height)})()}
+
+/* flow */
+$('start').onclick=()=>{music(true);$('mute').style.display='block';go('s1')};
+let lit=5;
+for(let i=0;i<5;i++){const c=document.createElement('button');c.className='candle';c.innerHTML='<i class="flame"></i><b></b>';c.onclick=()=>{if(c.classList.contains('off'))return;c.classList.add('off');lit--;if(lit>0){$('left').textContent='Lilin menyala: '+lit}else{$('left').textContent='Yeay! 🎉';confetti();setTimeout(()=>go('s2'),2600)}};$('candles').appendChild(c)}
+
+const Q=[
+{q:'Kapan pertama kali kita ketemu?',o:['Sekolah','Kuliah','Tempat les','Online'],a:0},
+{q:'Berapa streak TikTok kita?',o:['102','220','202','2002'],a:2},
+{q:'Setelah lulus, pertama kali ketemu kita ngapain?',o:['Nonton','Mancing','Makan bakso','Main game'],a:1},
+{q:'Kapan ulang tahun marmut imut?',o:['5 Maret','15 Maret','25 April','25 Maret'],a:3},
+{q:'Kesan pertama ketemu setelah drama remaja, haha?',o:['Canggung','Lucu','Kangen','Semua benar'],a:-1}
+];
+let qi=0,busy=false;
+function showQ(){const q=Q[qi];$('qn').textContent='Soal '+(qi+1)+' dari 5';$('qq').textContent=q.q;$('opts').innerHTML='';q.o.forEach((t,i)=>{const b=document.createElement('button');b.className='opt';b.textContent=t;b.onclick=()=>pick(b,i);$('opts').appendChild(b)});$('quiz').classList.add('on')}
+function pick(b,i){if(busy)return;const q=Q[qi];if(q.a===-1||i===q.a){busy=true;b.classList.add('ok');setTimeout(()=>{busy=false;qi++;if(qi<5)showQ();else win()},600)}else runAway()}
+function runAway(){busy=true;$('quiz').classList.remove('on');$('gt').textContent='Yah, kotaknya kabur! 🏃💨';$('gm').textContent='Tunggu ya...';const g=$('gift');
+g.animate([{transform:'translate(0,0)'},{transform:'translate(110px,-60px) rotate(20deg)'},{transform:'translate(-120px,70px) rotate(-20deg)'},{transform:'translate(0,-40px)'},{transform:'translate(320px,-300px) scale(.2)',opacity:0}],{duration:1500,fill:'forwards'}).onfinish=()=>{setTimeout(()=>{g.getAnimations().forEach(a=>a.cancel());g.animate([{transform:'scale(0)'},{transform:'scale(1.15)'},{transform:'scale(1)'}],{duration:600});$('gt').textContent='Dia balik lagi!';$('gm').textContent='Coba pencet lagi, jawab yang bener ya';busy=false},900)}}
+$('gift').onclick=()=>{if(busy||$('quiz').classList.contains('on'))return;showQ()};
+function win(){busy=true;$('quiz').classList.remove('on');$('gt').textContent='Semua bener! 🎉';$('gm').textContent='';$('gift').classList.add('open');confetti();setTimeout(()=>{go('letter');type()},1800)}
+
+const LETTER=`HBD! I hope life is a little kinder to you this year. i hope you find happiness in the smallest things, courage in difficult moments, and peace in places where you least expect it.
+
+please keep growing, keep dreaming, and never lose the little things that make you who you are. you deserve a life filled with genuine happiness, sincere love, and beautiful memories.
+
+gua harap suatu hari nanti, ketika lu melihat kembali bab hidup lu, lu akan menyadari seberapa jauh lu sudah datang dan lu pantas mendapatkan semua hal baik yang datang kepada lu.
+
+timakasiii sudah membuat gua senang. you deserve to receive just as much happiness from me as you've given me.
+-marmut imut gemes`;
+let tt;
+function type(){clearInterval(tt);$('txt').textContent='';$('letter').classList.remove('done');$('after').style.display='none';let i=0;
+const fin=()=>{clearInterval(tt);$('txt').textContent=LETTER;$('letter').classList.add('done');$('after').style.display='flex'};
+tt=setInterval(()=>{i++;$('txt').textContent=LETTER.slice(0,i);$('paper').scrollTop=1e5;if(i>=LETTER.length)fin()},38);$('paper').onclick=fin}
+$('again').onclick=type;$('next').onclick=()=>{go('s3');confetti()};$('back').onclick=()=>{go('letter');type()};
+</script></body></html>
